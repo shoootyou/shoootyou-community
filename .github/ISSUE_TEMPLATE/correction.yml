@@ -1,0 +1,29 @@
+name: Suggest a correction
+description: Report an error or suggest an improvement to a blog post
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: post-url
+    attributes:
+      label: Post URL
+      description: Link to the blog post that needs correcting
+      placeholder: https://shoootyou.dev/blog/...
+    validations:
+      required: true
+  - type: textarea
+    id: what-needs-correcting
+    attributes:
+      label: What needs correcting?
+      description: Describe the error or inaccuracy you found
+      placeholder: "The code example in section X has a typo..."
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-correction
+    attributes:
+      label: Suggested correction
+      description: How should it be fixed? (optional but helpful)
+      placeholder: "The correct syntax should be..."
+    validations:
+      required: false
